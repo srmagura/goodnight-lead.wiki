@@ -1,3 +1,4 @@
 Welcome to the LEAD Lab wiki!
 
-## Link
+Resources available on this wiki:
+- [[Administration guide]]
