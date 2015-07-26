@@ -1,6 +1,7 @@
 Welcome to the LEAD Lab wiki!
 
-# Administration guide
+## Administration guide
 LEAD Lab is designed so that non-technical administrators can perform most administrative actions. The following pages provide explanations and instructions for admins:
 * [[The admin site]]
 * [[Organizations and user registration]]
+* [[Editing the Dashboard text]]
