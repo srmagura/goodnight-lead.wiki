@@ -14,4 +14,12 @@ If you are on the correct page, you will see four editable textboxes. *Inventory
 * insert a hyperlink
 * insert an image
 
-and more.
+and more. When you are done editing, make sure to click the save button at the bottom of the page. After clicking save, your edits will be immediately visible on the dashboard.
+
+### Adding images
+Clicking the insert image button will open a dialog that gives you the option to enter an image URL or upload an image to the server. Please be aware that **uploading images to the server is not currently supported.** If you need to include an image, either find the image online or upload your image to an image hosting site like [imgur.com](imgur.com). Then paste the image's URL into the dialog.
+
+### Make sure your content displays correctly
+Every time you modify the *About panel contents*, view the dashboard to check that your content is displayed correctly. There may be cases where content looks different on the dashboard then it did in the editor. Since changes to the dashboard text are immediately visible to users, we recommend making changes to the dashboard during times when users are not likely to be using the site. 
+
+
