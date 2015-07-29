@@ -1,1 +1,2 @@
 Most administrative actions are performed using the Django admin site. To access the admin site, type the URL `[base_url]/admin` (e.g. `leadlab.com/admin`) into your browser's address bar. If you typed it correctly, the page will display a login form with the title "Django administration". If you have an admin account, entering your login credentials and submitting the form will bring you to the admin site. Regular users do not have access to the admin site. 
+
