@@ -14,6 +14,6 @@ Here's what you need to do on this page:
 
 When you are finished making edits, be sure to click one of the save buttons at the bottom of the page.
 
-**The "Default" organization**
+### The "Default" organization
 When LEAD Lab sets up its database, it automatically creates an organization named "Default". If you want, you can use the "Default" organization for users that don't belong to any organization. For example, you could have admin users sign up as members of "Default". Note that this is just a suggestion. You can delete "Default" if you want.
 
