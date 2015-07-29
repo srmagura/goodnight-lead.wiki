@@ -10,4 +10,4 @@ Here are descriptions for each of the categories and links on the admin homepage
 
 * Gl_Site - settings for LEAD Lab. The "Gl" comes from goodnight-lead, the original name of the LEAD Lab project.
   * Dashboard text - for editing the text that appears on the Dashboard. See [[Editing the Dashboard text]].
-  * Organizations - go here to create organizations and sessions. See [[Organizations and user registration]].
+  * Organizations - go here to create organizations and sessions. See [[Organizations]].
