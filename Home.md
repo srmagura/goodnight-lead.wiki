@@ -2,8 +2,13 @@ LEAD Lab is a web application that allows users to take psychological inventorie
 
 LEAD Lab is built on top of the [Django](https://www.djangoproject.com/) web framework. LEAD Lab's original name was goodnight-lead, or gl for short. The goodnight-lead name is still used in the code and, as a result, appears in the admin site.
 
+## Deployment guide
+These pages provide instructions for getting LEAD Lab running on a new server. A technical background is assumed.
+* [[The base URL]]
+
 ## Administration guide
-LEAD Lab is designed so that non-technical administrators can perform most administrative actions. The following pages provide explanations and instructions for admins:
+LEAD Lab is designed so that non-technical administrators can manage the site. The following pages provide explanations and instructions for admins:
 * [[The admin site]]
-* [[Organizations and user registration]]
+* [[Organizations]]
+* [[User registration]]
 * [[Editing the Dashboard text]]
