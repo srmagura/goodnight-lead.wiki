@@ -11,3 +11,6 @@ Here are descriptions for each of the categories and links on the admin homepage
 * Gl_Site - settings for LEAD Lab. The "Gl" comes from goodnight-lead, the original name of the LEAD Lab project.
   * Dashboard text - for editing the text that appears on the Dashboard. See [[Editing the Dashboard text]].
   * Organizations - go here to create organizations and sessions. See [[Organizations]].
+
+### Warning about deleting objects
+In some places, the admin site gives you the option to delete an object (like an organization or user). Note that when you delete an object, you also delete all other objects that were associated with it. So if 100 users belong to Organization X, deleting Organization X will delete all 100 of those users.
