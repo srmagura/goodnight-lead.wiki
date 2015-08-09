@@ -9,4 +9,9 @@ where `command_name` is the actual command name, of course.
 
 This command creates organizations, sessions, and users for testing purposes. It was originally written for testing the statistics page. Here's a rundown of what the command does:
 
-1. Clean up users created in the last run: delete users with `username='testadmin0'` and `username__startswith='testuser'`. This could cause a loss of data if, for example, a real user had a username that started with testuser.
+1. Delete users created in the last run: delete users with `username='testadmin0'` and `username__startswith='testuser'`. This could cause a loss of data if, for example, a real user had a username that started with testuser.
+2. Create organizations, sessions, and users:
+  * "UNC Chess Club"; session "Fall 2016" (10 users)
+  * "Strawhats"; session "East Blue" (9 users); session "Grand Line" (11 users)
+3. For each user, create randomly-generated submissions to each inventory. 
+
