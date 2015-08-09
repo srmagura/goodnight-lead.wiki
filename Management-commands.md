@@ -1,0 +1,12 @@
+`gl_site` defines some management commands for use in development and testing. To run one of these commands:
+
+    $ python3 manage.py command_name
+
+where `command_name` is the actual command name, of course.
+
+### insert_test_data
+**Warning:** Do not run this command in a production environment.
+
+This command creates organizations, sessions, and users for testing purposes. It was originally written for testing the statistics page. Here's a rundown of what the command does:
+
+1. Clean up users created in the last run: delete users with `username='testadmin0'` and `username__startswith='testuser'`. This could cause a loss of data if, for example, a real user had a username that started with testuser.
