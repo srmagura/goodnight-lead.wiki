@@ -12,3 +12,6 @@ LEAD Lab is designed so that non-technical administrators can manage the site. T
 * [[Organizations]]
 * [[User registration]]
 * [[Editing the Dashboard text]]
+
+## Development guide
+* [[Management commands]]
