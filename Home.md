@@ -4,6 +4,7 @@ LEAD Lab is built on top of the [Django](https://www.djangoproject.com/) web fra
 
 ## Deployment guide
 These pages provide instructions for getting LEAD Lab running on a new server. A technical background is assumed.
+* [[Creating root_admin]]
 * [[The base URL]]
 
 ## Administration guide
