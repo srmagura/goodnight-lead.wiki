@@ -1,1 +1,1 @@
-In LEAD Lab, you do not "create" admin users; instead, you can "promote" an existing user to an admin user by giving them admin privledges. There is one exception to rule; see [[Creating root_admin]].
+In LEAD Lab, you do not "create" admin users; instead, you "promote" an existing users to an admin users by giving them admin privledges. (There is one exception to this rule; see [[Creating root_admin]].) This page gives step-by-step instructions for promoting a regular user to admin.
