@@ -1,4 +1,5 @@
-LEAD Lab has a statistics page that allows you to view plots and statistics for collected inventory data.
+LEAD Lab has a statistics page that allows you to view plots and statistics for collected inventory data. To get to the stastics page, first login to LEAD Lab. Then click the "Statistics" link in the navigation bar at the top of the page. If you are using your phone, you'll need to tap the [[images/navbar_button.png]] icon to show the navigation bar.
 
-## The statistics page
-To get to the stastics page, first login to LEAD Lab. Then click the "Statistics" link in the navigation bar at the top of the page. If you are using your phone, you'll need to tap the [[images/navbar_button.png]] icon to show the navigation bar. 
+To fully understand the statistics page and exported files, you need to understand how inventories work. An inventory is really just a questionnaire &mdash; users choose an answer for each question and then click "submit". LEAD Lab then uses the a user's answers to compute *metrics*. Each metric provides a meaningful piece of information about the user's inventory submission.
+
+It's easiest to understand metrics by looking at some examples. The Big Five inventory defines five metrics: extraversion, agreeableness, conscientiousness, emotional stability, and openness.
