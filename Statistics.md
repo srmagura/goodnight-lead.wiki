@@ -2,4 +2,10 @@ LEAD Lab has a statistics page that allows you to view plots and statistics for 
 
 To fully understand the statistics page and exported files, you need to understand how inventories work. An inventory is really just a questionnaire &mdash; users choose an answer for each question and then click "submit". LEAD Lab then uses the a user's answers to compute *metrics*. Each metric provides a meaningful piece of information about the user's inventory submission.
 
-It's easiest to understand metrics by looking at some examples. The Big Five inventory defines five metrics: extraversion, agreeableness, conscientiousness, emotional stability, and openness.
+It's easiest to understand metrics by looking at some examples. The Big Five inventory defines five metrics: extraversion, agreeableness, conscientiousness, emotional stability, and openness. Each metric is a number in the range 1, ..., 7. For example, 
+
+    extraversion = (answer1 + (8 - answer6)) / 2,
+
+where `answer1` is the user's response to question 1, written as a number from 1 to 7. The other four metrics for Big Five are defined by similar formulae. Whenever a user completes the Big Five inventory, LEAD Lab calculates these five metrics and stores each of them in the database.
+
+Different inventories have different metrics. For example, Tolerance of Ambiguity has a single metric (score), while VIA has one metric for each strength (so 24 in total).
