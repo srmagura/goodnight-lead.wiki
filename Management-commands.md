@@ -13,7 +13,7 @@ This command creates organizations, sessions, and users for testing purposes. It
 2. Create organizations, sessions, and users:
   * "UNC Chess Club"; session "Fall 2016" (10 users)
   * "Strawhats"; session "East Blue" (9 users); session "Grand Line" (11 users)
-  * "Incompletionists"; session "Fall 2019" (10 users)
+  * "Incompletionists"; session "Fall 2016" (10 users)
     * 10 users complete BigFive
     * 9 users complete CoreSelf
     * 2 users complete CareerCommitment
