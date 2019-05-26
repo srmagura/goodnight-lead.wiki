@@ -13,11 +13,9 @@ by Django should work. For development, your Postgres instance needs to have
 a role named "gl_dev" with password "pw" and a database named
 "goodnight_lead". gl_dev needs to have CREATEDB permission for testing to work.
 
-To run in debug mode for development, you need to define two environment
-variables. You can do this by Adding the following to ~/.bashrc.
+To run in development mode, set
 ```
-export GOODNIGHT_LEAD_DEBUG=1
-export GOODNIGHT_LEAD_TEMPLATE_DEBUG=1
+DJANGO_SETTINGS_MODULE=goodnight_lead.settings.development
 ```
 
 To run the development server:
